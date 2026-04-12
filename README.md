@@ -1,1 +1,1 @@
-This codebase is solely for fun ^^
+This codebase is solely for fun ^_^
